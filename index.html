@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text-to-Speech App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Text-to-Speech App</h1>
+        <div class="theme-selector">
+            <label for="theme-select">Theme:</label>
+            <select id="theme-select">
+                <option value="light">Light</option>
+                <option value="dark">Dark</option>
+                <option value="blue">Blue</option>
+            </select>
+        </div>
+        <textarea id="text-input" placeholder="Enter text to speak..."></textarea>
+        <div id="char-count">0</div>
+        <div class="controls">
+            <select id="voice-select"></select>
+            <div class="sliders">
+                <label for="speed-slider">Speed: <span id="speed-value">1</span></label>
+                <input type="range" id="speed-slider" min="0.5" max="2" step="0.1" value="1">
+                <label for="pitch-slider">Pitch: <span id="pitch-value">1</span></label>
+                <input type="range" id="pitch-slider" min="0" max="2" step="0.1" value="1">
+            </div>
+            <button id="speak-btn">Speak</button>
+            <button id="stop-btn">Stop</button>
+        </div>
+        <div id="status">
+            <span id="status-text">Ready</span>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
